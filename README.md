@@ -142,8 +142,8 @@ la fase de clustering.
 - [x] Fase 1b — Extracción de detalle
 - [x] Fase 3 — Limpieza e ingeniería de datos
 - [x] Fase 4 — EDA
-- [ ] Fase 5 — Clustering en KNIME (en curso)
-- [ ] Fase 6 — Feature engineering (One-Hot, target encoding)
+- [x] Fase 5 — Clustering en KNIME (en curso)
+- [x] Fase 6 — Feature engineering (One-Hot, target encoding)
 - [ ] Fase 7 — Modelado predictivo (Random Forest, XGBoost)
 - [ ] Fase 8 — Evaluación final y documentación de resultados
 
